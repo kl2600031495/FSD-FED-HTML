@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button {
+    background-color: blue;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+body {
+    font-size: 20px;
+}
+    </style>
+</head>
+<body>
+    <h1 style="color: blue;text-align:center">Student Registration</h1>
+    <h3 style="color: black;text-align:center">Fill in your details to register</h3>
+    <form>
+        <label>Name:</label><br>
+            <input type="text"
+            placeholder="Enter your name"
+            required>
+    <br>
+    <label>E-mail:</label><br>
+    <input type="email"
+    placeholder="Enter your email"
+    required>
+    <br>
+    <label>Password:</label><br>
+    <input type="password"
+    placeholder="Enter Your password"
+    minlength="10"
+    pattern="[A-Z,a-z]">
+    <br>
+    <label>Gender:</label><br>
+    <input type="radio"
+    name="Gender"
+    value="Male"> Male
+    <input type="radio"
+    name="Gender"
+    value="Female"> Female
+     <input type="radio"
+    name="Gender"
+    value="Others"> Others
+    <br>
+    <label>Date Of Birth:</label><br>
+    <input type="date"
+    name="dob" required>
+    <br>    
+    <label>Select Department:</label><br>
+    <select name="Department" required>
+        <option value="">Select Department</option>
+        <option value="CSE">CSE</option>
+         <option value="EEE">EEE</option>
+         <option value="ECE">ECE</option>
+         <option value="ME">ME</option>
+    </select>
+         <br>
+         <label>Address:</label><br>
+         <input type="text"
+         placeholder="Enter Address">
+         <br><br>
+
+<button type="submit">Register</button>
+</form>
+
+</body>
+</html>

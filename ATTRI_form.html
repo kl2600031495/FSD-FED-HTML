@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Form Attributes</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <!-- 1. type - Specifies the input type -->
+        <label>Name:</label>
+        <input type="text"
+               name="username"
+               placeholder="Enter your name"
+               required
+               minlength="3"
+               maxlength="20"
+               autofocus>
+        <br><br>
+
+        <!-- 2. type=email - Accepts email address -->
+        <!-- 3. name - Specifies the input field name -->
+        <label>Email:</label>
+        <input type="email"
+               name="email"
+               placeholder="Enter your email"
+               required
+               autocomplete="on">
+        <br><br>
+
+        <!-- 4. type=password - Accepts password -->
+        <!-- 5. readonly - Makes input non-editable -->
+        <label>Password:</label>
+        <input type="password"
+               name="password"
+               value="123456"
+               readonly>
+        <br><br>
+
+        <!-- 6. value - Sets default value -->
+        <!-- 7. disabled - Disables the input -->
+        <label>College:</label>
+        <input type="text"
+               name="college"
+               value="KL University"
+               disabled>
+        <br><br>
+
+        <!-- 8. min - Specifies minimum allowed value -->
+        <!-- 9. max - Specifies maximum allowed value -->
+        <label>Age:</label>
+        <input type="number"
+               name="age"
+               min="18"
+               max="30">
+        <br><br>
+
+        <!-- 10. checked - Preselects checkbox -->
+        <label>Programming Languages:</label><br>
+
+        <input type="checkbox"
+               name="java"
+               value="Java"
+               checked> Java
+
+        <input type="checkbox"
+               name="python"
+               value="Python"> Python
+
+        <br><br>
+
+        <!-- 11. multiple - Allows multiple file selection -->
+        <label>Upload Documents:</label>
+        <input type="file"
+               name="documents"
+               multiple>
+        <br><br>
+
+        <!-- 12. pattern - Specifies input validation pattern -->
+        <label>Phone Number:</label>
+        <input type="text"
+               name="phone"
+               pattern="[0-9]{10}"
+               placeholder="Enter 10 digit number">
+        <br><br>
+
+        <!-- 13. autofocus - Automatically focuses input -->
+        <!-- Already used in Name field above -->
+
+        <!-- 14. autocomplete - Controls automatic suggestions -->
+        <!-- Already used in Email field above -->
+
+        <!-- 15. minlength - Specifies minimum characters -->
+        <!-- Already used in Name field above -->
+
+        <!-- 16. maxlength - Specifies maximum characters -->
+        <!-- Already used in Name field above -->
+
+        <!-- Submit button -->
+        <input type="submit" value="Register">
+
+        <!-- Reset button -->
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
